@@ -16,8 +16,6 @@ next-env.d.ts
 public/cesium/
 
 # Environment / secrets — never commit real values
-.env
-.env.*
 !.env.example
 
 # Python
@@ -40,7 +38,6 @@ instance/
 dump.rdb
 
 # OS / Editor
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -58,3 +55,4 @@ agent/
 # Scratch / diagnostics
 *.err
 scan.err
+config.bat
