@@ -2,14 +2,14 @@
   "name": "kimi-earth-sentinel-3d",
   "private": true,
   "version": "1.0.0",
-  "description": "Earth Sentinel 3D — Next.js App Router app: 3D globe frontend + /api/* environmental-intelligence backend",
+  "description": "Earth Sentinel 3D \u2014 Next.js App Router app: 3D globe frontend + /api/* environmental-intelligence backend",
   "engines": {
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev --webpack",
-    "build": "next build --webpack",
-    "start": "next start",
+    "dev": "node init && next dev --webpack",
+    "build": "node init && next build --webpack",
+    "start": "node init && next start",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
